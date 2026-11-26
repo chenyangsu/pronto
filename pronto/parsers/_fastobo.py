@@ -523,7 +523,7 @@ def _process_clause_term_union_of(clause, entity, ont):
 
 @process_clause_typedef.register(fastobo.typedef.UnionOfClause)
 def _process_clause_typedef_union_of(clause, entity, ont):
-    entity.union_of.add(str(clause.term))
+    entity.union_of.add(str(clause.typedef))
 
 
 @process_clause_term.register(fastobo.term.XrefClause)
